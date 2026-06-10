@@ -1,0 +1,166 @@
+body {
+  margin: 0;
+  background-image: url("https://thumbs.dreamstime.com/b/colorful-paint-splash-explosion-black-background-vibrant-artistic-abstract-bright-creating-dynamic-perfect-creative-412762183.jpg");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+}
+/* .top {
+  position: fixed;
+  width: 100%;
+  height: 10%;
+
+  top: 0px;
+}
+#head {
+  font-size: 2rem;
+  text-align: center;
+  margin: 12px auto;
+  font-family: "Open Sans", sans-serif;
+} */
+.content {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+#content-id {
+  font-size: 4rem;
+  font-family: "Rubik Wet Paint", cursive;
+  margin-bottom: 2%;
+  color: rgb(235, 135, 145);
+}
+.one {
+  color: rgb(237, 231, 242);
+}
+.two {
+  color: rgb(237, 231, 242);
+}
+.three {
+  color: rgb(237, 244, 248);
+}
+.four {
+  color:rgb(237, 231, 242);
+}
+.five {
+  color: rgb(237, 231, 242);
+}
+.six {
+  color: rgb(237, 231, 242);
+}
+#btn-id {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 260px;
+  height: 80px;
+
+  margin: 40px auto;
+
+  font-family: "Pacifico", cursive;
+  font-size: 2rem;
+  letter-spacing: 1px;
+
+  color: white;
+
+  background: linear-gradient(135deg, #00cfff, #ff4fd8);
+
+  border: none;
+  border-radius: 15px;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 0 10px rgba(0, 207, 255, 0.7),
+    0 0 20px rgba(255, 79, 216, 0.5);
+
+  transition: all 0.3s ease;
+
+  clip-path: polygon(
+    7% 0,
+    93% 0,
+    100% 50%,
+    93% 100%,
+    7% 100%,
+    0 50%
+  );
+}
+#btn-id:hover {
+  transform: scale(1.08);
+
+  box-shadow:
+    0 0 15px rgba(0, 207, 255, 1),
+    0 0 30px rgba(255, 79, 216, 0.8);
+
+  background: linear-gradient(135deg, #ff4fd8, #00cfff);
+}
+#btn-id:active {
+  transform: scale(0.96);
+}
+
+@media screen and (min-width: 470px) and (max-width: 650px) {
+  .body {
+    height: 100%;
+  }
+  #content-id {
+    font-size: 3rem;
+  }
+  #btn-id {
+    width: 200px;
+    height: 80px;
+    font-size: 1.5rem;
+    margin: 30px auto;
+  }
+}
+@media screen and (min-width: 300px) and (max-width: 470px) {
+  #content-id {
+    font-size: 2.5rem;
+  }
+  #btn-id {
+    width: 200px;
+    height: 50px;
+    font-size: 1.3rem;
+  }
+  .btn-text {
+    position: relative;
+    top: -35%;
+  }
+  .content {
+    margin-top: 20%;
+  }
+}
+@media screen and (min-width: 200px) and (max-width: 300px) {
+  #content-id {
+    font-size: 1.5rem;
+  }
+  #btn-id {
+    width: 100px;
+    height: 30px;
+    font-size: 0.8rem;
+  }
+  .btn-text {
+    position: relative;
+    top: -115%;
+  }
+  .content {
+    margin-top: 20%;
+  }
+}
+@media screen and (min-width: 1000px) and (max-width: 1200px) {
+  .content {
+    margin-top: -5%;
+  }
+  #content-id {
+    font-size: 3.5rem;
+  }
+  #btn-id {
+    width: 300px;
+    height: 80px;
+    font-size: 2rem;
+  }
+}

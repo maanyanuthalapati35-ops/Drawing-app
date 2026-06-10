@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sketch Pro</title>
+
+    <link rel="stylesheet" href="sketch.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- TOP NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="nav-left">
+
+            <div class="logo">
+                🎨
+            </div>
+
+            <div class="project-info">
+
+                <h2>Do It!</h2>
+
+                <span>Sketch Pro</span>
+
+            </div>
+
+        </div>
+
+        <div class="nav-center">
+
+            <button id="undo">
+                ↶ Undo
+            </button>
+
+            <button id="redo">
+                ↷ Redo
+            </button>
+
+            <button id="clear">
+                🗑 Clear
+            </button>
+
+        </div>
+
+        <div class="nav-right">
+
+            <label
+                for="upload"
+                class="upload-btn">
+
+                📁 Upload
+
+            </label>
+
+            <input
+                type="file"
+                id="upload"
+                hidden>
+
+            <button id="download">
+
+                ⬇ Download
+
+            </button>
+
+            <button id="darkMode">
+
+                🌙
+
+            </button>
+
+            <button class="share-btn">
+
+                Share
+
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- MAIN LAYOUT -->
+
+    <div class="container">
+
+        <!-- LEFT TOOLBAR -->
+
+        <aside class="sidebar">
+
+            <button
+                class="tool active-tool"
+                id="brush">
+
+                🖌️
+                <span>Brush</span>
+
+            </button>
+
+            <button
+                class="tool"
+                id="eraser">
+
+                🧽
+                <span>Eraser</span>
+
+            </button>
+<h3 class="shape-title">Shapes</h3>
+
+<div class="shapes-grid">
+
+    <button class="shape-btn" data-shape="line">／</button>
+
+    <button class="shape-btn" data-shape="arrow">➜</button>
+
+    <button class="shape-btn" data-shape="rectangle">□</button>
+
+    <button class="shape-btn" data-shape="circle">○</button>
+
+    <button class="shape-btn" data-shape="triangle">△</button>
+
+    <button class="shape-btn" data-shape="diamond">◇</button>
+
+    <button class="shape-btn" data-shape="star">★</button>
+
+    <button class="shape-btn" data-shape="heart">♥</button>
+
+</div>
+                 
+        </aside>
+
+        <!-- CANVAS SECTION -->
+
+        <main class="canvas-section">
+
+            <div class="canvas-container">
+
+                <canvas id="canvas"></canvas>
+            </div>
+
+        </main>
+
+        <!-- RIGHT SETTINGS -->
+
+        <aside class="settings">
+
+            <div class="panel">
+
+                <h3>Brush Size</h3>
+
+                <input
+                    type="range"
+                    id="brushSize"
+                    min="1"
+                    max="50"
+                    value="5">
+
+                <div id="brushValue">
+
+                    5 px
+
+                </div>
+
+            </div>
+            <div class="panel">
+    <h3>Brush Type</h3>
+
+    <select id="brushType">
+        <option value="brush">Brush</option>
+        <option value="calligraphy">Calligraphy Brush</option>
+        <option value="airbrush">Airbrush</option>
+        <option value="marker">Marker</option>
+        <option value="crayon">Crayon</option>
+        <option value="watercolor">Watercolor</option>
+    </select>
+</div>
+
+            <div class="panel">
+
+                <h3>Opacity</h3>
+
+                <input
+                    type="range"
+                    id="opacity"
+                    min="0"
+                    max="100"
+                    value="100">
+
+            </div>
+
+            <div class="panel">
+
+                <h3>Color Picker</h3>
+
+                <input
+                    type="color"
+                    id="colorPicker"
+                    value="#000000">
+
+                <div class="color-palette">
+
+                    <span class="palette black"></span>
+
+                    <span class="palette red"></span>
+
+                    <span class="palette orange"></span>
+
+                    <span class="palette yellow"></span>
+
+                    <span class="palette green"></span>
+
+                    <span class="palette blue"></span>
+
+                    <span class="palette purple"></span>
+
+                </div>
+
+            </div>
+
+    <h3>Canvas Background</h3>
+
+<div class="bg-colors">
+
+    <span class="bg-color" data-color="#ffffff" style="background:#ffffff"></span>
+
+    <span class="bg-color" data-color="#fef3c7" style="background:#fef3c7"></span>
+
+    <span class="bg-color" data-color="#dbeafe" style="background:#dbeafe"></span>
+
+    <span class="bg-color" data-color="#dcfce7" style="background:#dcfce7"></span>
+
+    <span class="bg-color" data-color="#fbcfe8" style="background:#fbcfe8"></span>
+
+    <span class="bg-color" data-color="#e5e7eb" style="background:#e5e7eb"></span>
+
+</div>
+
+<input
+    type="color"
+    id="bgColorPicker"
+    value="#ffffff">
+
+            
+
+        </aside>
+
+    </div>
+
+    <script src="sketch.js"></script>
+
+</body>
+</html>
